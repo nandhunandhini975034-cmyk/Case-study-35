@@ -1,0 +1,7 @@
+class College{ }
+class Dept extends College{ }
+class Student extends Dept{
+    public static void main(String[] args){
+        System.out.print("Student");
+    }
+}
